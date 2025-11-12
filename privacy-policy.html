@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - DrinkLog</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f5f5f7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #007AFF;
+            margin-bottom: 10px;
+        }
+
+        .last-updated {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #333;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #007AFF;
+        }
+
+        h3 {
+            font-size: 20px;
+            color: #007AFF;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        h4 {
+            font-size: 18px;
+            color: #333;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #007AFF;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            background: #f5f5f7;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .lang-toggle {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .lang-toggle button {
+            background: #007AFF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .lang-toggle button.active {
+            background: #0051D5;
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        a {
+            color: #007AFF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>プライバシーポリシー / Privacy Policy</h1>
+        <p class="last-updated">最終更新日 / Last Updated: 2025年11月12日 / November 12, 2025</p>
+
+        <div class="lang-toggle">
+            <button onclick="showLanguage('ja')" id="btn-ja" class="active">日本語</button>
+            <button onclick="showLanguage('en')" id="btn-en">English</button>
+        </div>
+
+        <!-- 日本語版 -->
+        <div id="content-ja" class="lang-content active">
+            <div class="section">
+                <h2>DrinkLog プライバシーポリシー</h2>
+                <p>DrinkLog（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めています。本プライバシーポリシーでは、本アプリがどのような情報を収集し、どのように使用するかを説明します。</p>
+            </div>
+
+            <div class="section">
+                <h3>1. 収集する情報</h3>
+                <p>本アプリは以下の情報を収集します：</p>
+
+                <h4>1.1 ユーザーが入力する情報</h4>
+                <ul>
+                    <li>飲食記録の内容（飲食したもの、金額、日付）</li>
+                    <li>これらの情報は、ユーザーが自発的に入力したものです</li>
+                </ul>
+
+                <h4>1.2 自動的に収集される情報</h4>
+                <ul>
+                    <li>匿名ユーザーID（Firebase Anonymous Authenticationによる）</li>
+                    <li>アプリの使用状況（クラッシュレポート等、技術的な情報）</li>
+                </ul>
+
+                <h4>収集しない情報:</h4>
+                <ul>
+                    <li>氏名、メールアドレス、電話番号などの個人を特定できる情報</li>
+                    <li>位置情報</li>
+                    <li>連絡先</li>
+                    <li>写真やカメラへのアクセス</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>2. 情報の利用目的</h3>
+                <p>収集した情報は以下の目的で使用されます：</p>
+                <ul>
+                    <li>飲食記録の保存と表示</li>
+                    <li>月別・年別の集計機能の提供</li>
+                    <li>アプリの機能改善</li>
+                    <li>技術的な問題の診断と修正</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>3. 情報の保管</h3>
+
+                <h4>3.1 保管場所</h4>
+                <ul>
+                    <li>ユーザーデータはGoogle Firebase（Firestore）に保存されます</li>
+                    <li>データセンターは米国およびその他の地域にあります</li>
+                </ul>
+
+                <h4>3.2 セキュリティ</h4>
+                <ul>
+                    <li>すべてのデータは暗号化されて送信されます（HTTPS）</li>
+                    <li>Firestoreのセキュリティルールにより、ユーザーは自分のデータのみアクセス可能です</li>
+                </ul>
+
+                <h4>3.3 データの保持期間</h4>
+                <ul>
+                    <li>データはユーザーがアプリを削除するまで保管されます</li>
+                    <li>アプリを削除すると、匿名IDが失われ、データへのアクセスができなくなります</li>
+                    <li>使用されていないデータは定期的に削除される場合があります</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>4. 情報の共有</h3>
+                <p>本アプリは、以下の場合を除き、ユーザー情報を第三者と共有しません：</p>
+                <ul>
+                    <li>法的義務がある場合（裁判所の命令など）</li>
+                    <li>ユーザーの同意がある場合</li>
+                </ul>
+
+                <h4>第三者サービス:</h4>
+                <p>本アプリは以下の第三者サービスを使用しています：</p>
+                <ul>
+                    <li><strong>Google Firebase</strong>: 認証とデータベース<br>
+                    プライバシーポリシー: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>5. ユーザーの権利</h3>
+
+                <h4>5.1 データへのアクセス</h4>
+                <p>アプリ内でいつでも自分のデータを閲覧できます</p>
+
+                <h4>5.2 データの削除</h4>
+                <ul>
+                    <li>アプリ内で記録を個別に削除できます</li>
+                    <li>アプリをアンインストールすることで、すべてのデータへのアクセスを失います</li>
+                </ul>
+
+                <h4>5.3 匿名認証の制限</h4>
+                <ul>
+                    <li>本アプリは匿名認証を使用しているため、アプリを削除すると、データの復元ができません</li>
+                    <li>機種変更時にデータを移行する機能は現在提供していません</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>6. クッキーとトラッキング</h3>
+                <p>本アプリはクッキーや広告トラッキングを使用しません。</p>
+            </div>
+
+            <div class="section">
+                <h3>7. 子どもの個人情報</h3>
+                <p>本アプリは13歳未満の子どもを対象としていません。13歳未満の子どもから意図的に個人情報を収集することはありません。</p>
+            </div>
+
+            <div class="section">
+                <h3>8. プライバシーポリシーの変更</h3>
+                <p>本プライバシーポリシーは、必要に応じて更新される場合があります。重要な変更がある場合は、アプリ内で通知します。</p>
+            </div>
+
+            <div class="section">
+                <h3>9. お問い合わせ</h3>
+                <p>プライバシーに関するご質問やご懸念がある場合は、以下までお問い合わせください：</p>
+                <div class="contact-info">
+                    <p><strong>開発者:</strong> Nagatomo</p>
+                    <p><strong>メールアドレス:</strong> <a href="mailto:nagatomo.dev+drinklog@gmail.com">nagatomo.dev+drinklog@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- English Version -->
+        <div id="content-en" class="lang-content">
+            <div class="section">
+                <h2>DrinkLog Privacy Policy</h2>
+                <p>DrinkLog ("the App") respects user privacy and is committed to protecting personal information. This Privacy Policy explains what information the App collects and how it is used.</p>
+            </div>
+
+            <div class="section">
+                <h3>1. Information We Collect</h3>
+                <p>The App collects the following information:</p>
+
+                <h4>1.1 User-Provided Information</h4>
+                <ul>
+                    <li>Dining/drinking records (items consumed, amounts, dates)</li>
+                    <li>This information is voluntarily entered by users</li>
+                </ul>
+
+                <h4>1.2 Automatically Collected Information</h4>
+                <ul>
+                    <li>Anonymous User ID (via Firebase Anonymous Authentication)</li>
+                    <li>App usage data (crash reports, technical information)</li>
+                </ul>
+
+                <h4>Information We DO NOT Collect:</h4>
+                <ul>
+                    <li>Personally identifiable information (name, email, phone number)</li>
+                    <li>Location data</li>
+                    <li>Contacts</li>
+                    <li>Photos or camera access</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>2. How We Use Information</h3>
+                <p>Collected information is used for:</p>
+                <ul>
+                    <li>Storing and displaying dining records</li>
+                    <li>Providing monthly and yearly summary features</li>
+                    <li>Improving app functionality</li>
+                    <li>Diagnosing and fixing technical issues</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>3. Information Storage</h3>
+
+                <h4>3.1 Storage Location</h4>
+                <ul>
+                    <li>User data is stored in Google Firebase (Firestore)</li>
+                    <li>Data centers are located in the United States and other regions</li>
+                </ul>
+
+                <h4>3.2 Security</h4>
+                <ul>
+                    <li>All data is transmitted encrypted (HTTPS)</li>
+                    <li>Firestore security rules ensure users can only access their own data</li>
+                </ul>
+
+                <h4>3.3 Data Retention</h4>
+                <ul>
+                    <li>Data is retained until the user deletes the app</li>
+                    <li>Deleting the app results in loss of the anonymous ID and inability to access data</li>
+                    <li>Unused data may be periodically deleted</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>4. Information Sharing</h3>
+                <p>The App does not share user information with third parties except:</p>
+                <ul>
+                    <li>When legally required (court orders, etc.)</li>
+                    <li>With user consent</li>
+                </ul>
+
+                <h4>Third-Party Services:</h4>
+                <p>The App uses the following third-party services:</p>
+                <ul>
+                    <li><strong>Google Firebase</strong>: Authentication and database<br>
+                    Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>5. User Rights</h3>
+
+                <h4>5.1 Data Access</h4>
+                <p>Users can view their data within the app at any time</p>
+
+                <h4>5.2 Data Deletion</h4>
+                <ul>
+                    <li>Individual records can be deleted within the app</li>
+                    <li>Uninstalling the app results in loss of access to all data</li>
+                </ul>
+
+                <h4>5.3 Anonymous Authentication Limitations</h4>
+                <ul>
+                    <li>Due to anonymous authentication, data cannot be recovered after app deletion</li>
+                    <li>Data migration for device changes is currently not supported</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>6. Cookies and Tracking</h3>
+                <p>The App does not use cookies or advertising tracking.</p>
+            </div>
+
+            <div class="section">
+                <h3>7. Children's Privacy</h3>
+                <p>The App is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
+            </div>
+
+            <div class="section">
+                <h3>8. Changes to Privacy Policy</h3>
+                <p>This Privacy Policy may be updated as necessary. Significant changes will be notified within the app.</p>
+            </div>
+
+            <div class="section">
+                <h3>9. Contact Us</h3>
+                <p>For questions or concerns about privacy, please contact:</p>
+                <div class="contact-info">
+                    <p><strong>Developer:</strong> Nagatomo</p>
+                    <p><strong>Email:</strong> <a href="mailto:nagatomo.dev+drinklog@gmail.com">nagatomo.dev+drinklog@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showLanguage(lang) {
+            // Hide all content
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.querySelectorAll('.lang-toggle button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected language
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
